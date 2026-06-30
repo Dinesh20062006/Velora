@@ -1,0 +1,102 @@
+.login{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.login-container{
+
+    width:100%;
+    max-width:420px;
+
+    text-align:center;
+
+}
+
+.login-image{
+
+    width:250px;
+
+    margin-bottom:25px;
+
+}
+
+.login h1{
+
+    color:white;
+
+    margin-bottom:10px;
+
+    font-size:36px;
+
+}
+
+.login p{
+
+    color:#d8d8f5;
+
+    margin-bottom:30px;
+
+}
+
+.login input{
+
+    margin-bottom:18px;
+
+}
+
+.forgot-password{
+
+    text-align:right;
+
+    margin-bottom:25px;
+
+}
+
+.forgot-password a{
+
+    color:#BFA8FF;
+
+    text-decoration:none;
+
+}
+
+.forgot-password a:hover{
+
+    color:white;
+
+}
+
+.signup-link{
+
+    margin-top:25px;
+
+    color:white;
+
+}
+
+.signup-link a{
+
+    color:#6C63FF;
+
+    text-decoration:none;
+
+    margin-left:6px;
+
+    font-weight:bold;
+
+}
+
+.signup-link a:hover{
+
+    color:white;
+
+}

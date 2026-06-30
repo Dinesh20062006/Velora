@@ -1,0 +1,15 @@
+.user-layout{
+    min-height:100vh;
+    background:#F8F9FC;
+}
+
+.layout-body{
+    display:flex;
+}
+
+.layout-content{
+    flex:1;
+    padding:30px;
+    background:#F8F9FC;
+    min-height:calc(100vh - 140px);
+}

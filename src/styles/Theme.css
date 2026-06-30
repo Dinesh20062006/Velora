@@ -1,0 +1,214 @@
+/* ===========================
+   GLOBAL RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   MAIN BACKGROUND
+=========================== */
+
+body{
+
+    background:
+        linear-gradient(
+            135deg,
+            #120C38 0%,
+            #1B124A 30%,
+            #25175E 60%,
+            #140D3D 100%
+        );
+
+    position:relative;
+}
+
+
+/* ===========================
+   PURPLE GLOW 1
+=========================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:650px;
+    height:650px;
+
+    top:-220px;
+    right:-180px;
+
+    border-radius:50%;
+
+    background:rgba(108,99,255,.30);
+
+    filter:blur(140px);
+
+    animation:glowOne 18s ease-in-out infinite alternate;
+
+    z-index:-2;
+}
+
+
+/* ===========================
+   PINK GLOW
+=========================== */
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:600px;
+    height:600px;
+
+    left:-180px;
+    bottom:-180px;
+
+    border-radius:50%;
+
+    background:rgba(255,109,174,.18);
+
+    filter:blur(140px);
+
+    animation:glowTwo 20s ease-in-out infinite alternate;
+
+    z-index:-2;
+}
+
+
+/* ===========================
+   EXTRA PURPLE LIGHT
+=========================== */
+
+#root{
+
+    position:relative;
+
+    min-height:100vh;
+}
+
+#root::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:450px;
+    height:450px;
+
+    top:25%;
+
+    left:55%;
+
+    border-radius:50%;
+
+    background:rgba(129,104,255,.18);
+
+    filter:blur(120px);
+
+    animation:glowThree 16s ease-in-out infinite alternate;
+
+    pointer-events:none;
+
+    z-index:-1;
+}
+
+
+/* ===========================
+   GLASS EFFECT
+=========================== */
+
+.glass{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:20px;
+
+}
+
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes glowOne{
+
+    from{
+
+        transform:
+        translate(0px,0px)
+        scale(1);
+
+    }
+
+    to{
+
+        transform:
+        translate(-120px,90px)
+        scale(1.15);
+
+    }
+
+}
+
+@keyframes glowTwo{
+
+    from{
+
+        transform:
+        translate(0px,0px)
+        scale(1);
+
+    }
+
+    to{
+
+        transform:
+        translate(150px,-100px)
+        scale(1.2);
+
+    }
+
+}
+
+@keyframes glowThree{
+
+    from{
+
+        transform:
+        translate(0px,0px)
+        scale(1);
+
+    }
+
+    to{
+
+        transform:
+        translate(-80px,80px)
+        scale(1.1);
+
+    }
+
+}

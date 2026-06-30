@@ -1,0 +1,157 @@
+.onboarding{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+    position:relative;
+
+    color:white;
+
+}
+
+.skip-btn{
+
+    position:absolute;
+
+    top:30px;
+
+    right:30px;
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+.skip-btn:hover{
+
+    color:#6C63FF;
+
+}
+
+.onboarding-image img{
+
+    width:320px;
+
+    margin-bottom:40px;
+
+}
+
+.onboarding-content h1{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+.onboarding-content p{
+
+    font-size:18px;
+
+    color:#D8D8F5;
+
+    line-height:30px;
+
+    max-width:450px;
+
+}
+
+.indicator{
+
+    display:flex;
+
+    gap:12px;
+
+    margin:45px 0;
+
+}
+
+.indicator span{
+
+    width:12px;
+
+    height:12px;
+
+    background:#666;
+
+    border-radius:50%;
+
+}
+
+.indicator .active{
+
+    background:#6C63FF;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.previous-btn{
+
+    padding:12px 28px;
+
+    background:transparent;
+
+    border:2px solid #6C63FF;
+
+    color:white;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
+
+.previous-btn:hover{
+
+    background:#6C63FF;
+
+}
+
+.next-btn{
+
+    padding:12px 35px;
+
+    background:#6C63FF;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.next-btn:hover{
+
+    background:#564DFF;
+
+}
