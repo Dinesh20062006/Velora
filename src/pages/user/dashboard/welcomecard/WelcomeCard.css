@@ -1,0 +1,45 @@
+.welcome-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.12);
+}
+.welcome-text{
+   flex:1;
+}
+.welcome-text h2{
+    color:white;
+    font-size:28px;
+    margin-bottom:12px;
+}
+.welcome-text p{
+    color:#D8D8F5;
+    line-height:28px;
+    max-width:600px;
+}
+.welcome-status{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.status-box{
+    text-align:center;
+    background:rgba(255,255,255,.10);
+    padding:20px 30px;
+    border-radius:15px;
+}
+.status-box h3{
+    color:white;
+    margin-bottom:10px;
+}
+.safe{
+    color:#00E676;
+    font-size:22px;
+    font-weight:bold;
+}

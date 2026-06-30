@@ -34,13 +34,6 @@ function Onboarding2() {
 
       </div>
 
-      <div className="indicator">
-
-        <span></span>
-        <span className="active"></span>
-        <span></span>
-
-      </div>
 
       <div className="buttons">
 

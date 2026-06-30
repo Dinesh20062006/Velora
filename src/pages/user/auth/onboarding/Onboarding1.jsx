@@ -4,17 +4,10 @@ import { useNavigate } from "react-router-dom";
 import image from "../../../../assets/images/onboarding-1.png";
 
 function Onboarding1() {
-
   const navigate = useNavigate();
-
-  return (
-
+ return (
    <div className="onboarding">
-
-    <button
-        className="skip-btn"
-        onClick={() => navigate("/login")}
-    >
+    <button className="skip-btn" onClick={() => navigate("/login")}>
         Skip
     </button>
 
@@ -34,12 +27,7 @@ function Onboarding1() {
 
     </div>
 
-    <div className="indicator">
-        <span className="active"></span>
-        <span></span>
-        <span></span>
-    </div>
-
+   
     <button
         className="next-btn"
         onClick={() => navigate("/onboarding2")}

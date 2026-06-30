@@ -1,0 +1,31 @@
+.route{
+
+    max-width:700px;
+
+    margin:auto;
+
+    padding:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.route h1{
+
+    color:white;
+
+    font-size:38px;
+
+}
+
+.route p{
+
+    color:#D8D8F5;
+
+    line-height:28px;
+
+}
