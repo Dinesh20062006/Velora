@@ -22,3 +22,4 @@ function WelcomeCard() {
         </div>
     )
 }
+export default WelcomeCard;

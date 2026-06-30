@@ -16,9 +16,7 @@ function Footer() {
         <a href="#">Help</a>
       </div>
 
-      <div className="footer-copy">
-        © 2026 Velora. All Rights Reserved.
-      </div>
+     
 
     </footer>
   );
