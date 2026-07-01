@@ -6,6 +6,7 @@ import Input from "../../../../common/Input/Input";
 import Button from "../../../../common/Button/Button";
 import {useNavigate} from "react-router-dom";
 import { FaMapMarkedAlt, FaRoute } from "react-icons/fa";
+import loginImage from "../../../../assets/images/map.jpeg";
 
 function SafeRoute() {
     const navigate = useNavigate();
@@ -38,14 +39,7 @@ function SafeRoute() {
                 </div>
 
                 <div className="map-card">
-
-                    <FaMapMarkedAlt className="map-icon"/>
-
-                    <h2>Google Map</h2>
-
-                    <p>
-                        Map will be displayed here.
-                    </p>
+                    <img src={loginImage} alt="Map" className="map-image" />
 
                 </div>
 

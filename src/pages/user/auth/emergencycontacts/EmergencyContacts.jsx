@@ -75,9 +75,9 @@ function EmergencyContacts() {
 
                             <h2>{contact.name}</h2>
 
-                            <p>{contact.phone}</p>
+                            <p style={{ color: "#ffffff" }}>{contact.phone}</p>
 
-                            <span>{contact.type}</span>
+                            <span style={{ color: "#ffffff" }}>{contact.type}</span>
 
                         </div>
 

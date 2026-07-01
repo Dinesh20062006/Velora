@@ -44,7 +44,7 @@
 
     border-radius:20px;
 
-    border:2px dashed #6C63FF;
+    border:2px solid #6C63FF;
 
     background:rgba(255,255,255,.08);
 
@@ -59,24 +59,20 @@
     text-align:center;
 
 }
+.map-image{
 
-.map-icon{
+    width:100%;
 
-    font-size:80px;
+    height:100%;
 
-    color:#6C63FF;
-
-    margin-bottom:20px;
-
-}
-
-.map-card h2{
-
-    color:white;
-
-    margin-bottom:10px;
+    object-fit:cover;
+    border-radius:20px;
 
 }
+
+
+
+
 
 .route-info{
 

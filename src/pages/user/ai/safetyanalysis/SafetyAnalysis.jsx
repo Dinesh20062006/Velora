@@ -3,7 +3,7 @@ import {useNavigate} from "react-router-dom";
 import UserLayout from "../../../../layouts/UserLayout";
 
 import Button from "../../../../common/Button/Button";
-
+import ai from "../../../../assets/images/ai.png";
 function SafetyAnalysis() {
   const navigate = useNavigate();
 
@@ -28,7 +28,7 @@ function SafetyAnalysis() {
 
                     <div className="analysis-placeholder">
 
-                        AI Analysis Frame
+                        <img src={ai} alt="AI" className="ai-image" />
 
                     </div>
 

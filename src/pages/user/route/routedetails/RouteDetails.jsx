@@ -3,13 +3,14 @@ import "./RouteDetails.css";
 import UserLayout from "../../../../layouts/UserLayout";
 import {useNavigate} from "react-router-dom";
 import Button from "../../../../common/Button/Button";
+import BackButton from "../../../../common/BackButton/BackButton";
 
 function RouteDetails() {
     const navigate = useNavigate();
     return (
 
         <UserLayout>
-
+            <BackButton />
             <div className="route-details">
 
                 <h1>Recommended Safe Route</h1>

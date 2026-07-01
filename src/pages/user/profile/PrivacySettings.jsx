@@ -2,6 +2,7 @@ import "./PrivacySettings.css";
 
 import UserLayout from "../../../layouts/UserLayout";
 import { useNavigate } from "react-router-dom";
+import BackButton from "../../../common/BackButton/BackButton";
 
 import {
   FiArrowLeft,
@@ -22,17 +23,12 @@ function PrivacySettings() {
   return (
 
     <UserLayout>
-
+<BackButton />
       <div className="privacy-page">
 
         <div className="privacy-header">
 
-          <button
-            className="back-btn"
-            onClick={() => navigate(-1)}
-          >
-            <FiArrowLeft />
-          </button>
+        
 
           <h1>Privacy Settings</h1>
 

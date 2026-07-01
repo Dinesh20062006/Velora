@@ -5,7 +5,6 @@ import "./AddEmergencyContact.css";
 
 import Button from "../../../../common/Button/Button";
 import Input from "../../../../common/Input/Input";
-
 function AddEmergencyContact() {
 
     const navigate = useNavigate();
@@ -54,7 +53,7 @@ function AddEmergencyContact() {
         <div className="contact">
 
             <div className="contact-container">
-
+      
                 <h1>Add Emergency Contact</h1>
 
                 <p>

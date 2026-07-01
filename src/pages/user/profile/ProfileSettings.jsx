@@ -4,6 +4,7 @@ import UserLayout from "../../../layouts/UserLayout";
 import { useNavigate } from "react-router-dom";
 
 import logo from "../../../assets/logos/velora-trans.png";
+import BackButton from "../../../common/BackButton/BackButton";
 
 import {
     FiArrowLeft,
@@ -25,7 +26,7 @@ function ProfileSettings() {
     return (
 
         <UserLayout>
-
+<BackButton />
             <div className="settings-page">
 
                 <div className="settings-header">

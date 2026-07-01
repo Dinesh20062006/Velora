@@ -88,7 +88,7 @@ function EditProfile() {
 
                 </div>
 
-                <button className="save-btn">
+                <button className="save-btn" onClick={() => navigate("/profile")}>
 
                     <FiSave />
 

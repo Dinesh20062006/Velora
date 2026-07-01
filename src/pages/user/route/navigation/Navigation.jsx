@@ -1,6 +1,7 @@
 import "./Navigation.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
+import loginImage from "../../../../assets/images/map.jpeg";
 
 import Button from "../../../../common/Button/Button";
 import {useNavigate} from "react-router-dom";
@@ -10,13 +11,14 @@ import {
     FaMapMarkedAlt,
     FaArrowRight
 } from "react-icons/fa";
+import BackButton from "../../../../common/BackButton/BackButton";
 
 function Navigation() {
     const navigate = useNavigate();
     return (
 
         <UserLayout>
-
+            <BackButton />
             <div className="navigation">
 
                 <div className="navigation-header">
@@ -30,11 +32,7 @@ function Navigation() {
 
                 <div className="map-container">
 
-                    <FaMapMarkedAlt className="map-icon"/>
-
-                    <h2>Google Map</h2>
-
-                    <p>Map will be displayed here.</p>
+                    <img src={loginImage} alt="Map" className="map-image" />
 
                 </div>
 

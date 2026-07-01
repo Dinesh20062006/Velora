@@ -2,6 +2,7 @@ import "./Support.css";
 
 import UserLayout from "../../../layouts/UserLayout";
 import { useNavigate } from "react-router-dom";
+import BackButton from "../../../common/BackButton/BackButton";
 
 import {
   FiArrowLeft,
@@ -16,7 +17,7 @@ function Support() {
   return (
 
     <UserLayout>
-
+<BackButton />
       <div className="support-page">
 
         <div className="support-header">

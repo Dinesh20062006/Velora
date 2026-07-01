@@ -13,7 +13,7 @@ import {
 } from "react-icons/fi";
 
 import { useNavigate } from "react-router-dom";
-
+import BackButton from "../../../common/BackButton/BackButton";
 function Notification() {
 
     const navigate = useNavigate();
@@ -21,7 +21,7 @@ function Notification() {
     return (
 
         <UserLayout>
-
+            <BackButton />
             <div className="notification-page">
 
                 <div className="notify-header">
@@ -62,7 +62,6 @@ function Notification() {
 
                         </div>
 
-                        <FiChevronRight className="notify-arrow"/>
 
                     </div>
 
@@ -95,7 +94,6 @@ function Notification() {
 
                         </div>
 
-                        <FiChevronRight className="notify-arrow"/>
 
                     </div>
 
@@ -132,7 +130,6 @@ function Notification() {
 
                         </div>
 
-                        <FiChevronRight className="notify-arrow"/>
 
                     </div>
 
@@ -165,7 +162,6 @@ function Notification() {
 
                         </div>
 
-                        <FiChevronRight className="notify-arrow"/>
 
                     </div>
 
@@ -198,7 +194,6 @@ function Notification() {
 
                         </div>
 
-                        <FiChevronRight className="notify-arrow"/>
 
                     </div>
 
@@ -231,7 +226,6 @@ function Notification() {
 
                         </div>
 
-                        <FiChevronRight className="notify-arrow"/>
 
                     </div>
 
