@@ -1,10 +1,14 @@
 import "./SafetyAnalysis.css";
-
+import {useNavigate} from "react-router-dom";
 import UserLayout from "../../../../layouts/UserLayout";
 
-function SafetyAnalysis(){
+import Button from "../../../../common/Button/Button";
 
-    return(
+function SafetyAnalysis() {
+  const navigate = useNavigate();
+
+
+    return (
 
         <UserLayout>
 
@@ -12,34 +16,85 @@ function SafetyAnalysis(){
 
                 <h1>AI Safety Analysis</h1>
 
-                <div className="analysis-card">
+                <p className="location">
 
-                    <h2>Safety Score</h2>
+                    📍 MG Road, Bangalore
 
-                    <span>92 / 100</span>
+                </p>
+
+                <div className="analysis-frame">
+
+                    <h2>Area Safety Analysis</h2>
+
+                    <div className="analysis-placeholder">
+
+                        AI Analysis Frame
+
+                    </div>
+
+                </div>
+
+                <div className="statistics">
+
+                    <div className="card">
+
+                        <h1>87</h1>
+
+                        <p>Safety Score</p>
+
+                    </div>
+
+                    <div className="small-cards">
+
+                        <div className="mini-card">
+
+                            <h2>2</h2>
+
+                            <p>Incidents Today</p>
+
+                        </div>
+
+                        <div className="mini-card">
+
+                            <h2>5</h2>
+
+                            <p>Safe Zones Nearby</p>
+
+                        </div>
+
+                        <div className="mini-card">
+
+                            <h2>94%</h2>
+
+                            <p>AI Confidence</p>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
-                <div className="analysis-card">
+                <h2>AI Insights</h2>
 
-                    <h2>Risk Level</h2>
+                <div className="insight">
 
-                    <span>Low Risk</span>
+                    🟢 Safety score improved by 8 points this week.
+
+                </div>
+
+                <div className="insight">
+
+                    🟡 Two incidents reported within 500 m.
 
                 </div>
 
-                <div className="analysis-card">
+                <div className="insight">
 
-                    <h2>Recommendation</h2>
-
-                    <p>
-
-                        This area is safe for travel.
-                        Stay on well-lit roads.
-
-                    </p>
+                    🔵 Police patrol increased by 30%.
 
                 </div>
+
+                <Button text="Ask AI" onClick={() => navigate("/ai")} />
 
             </div>
 

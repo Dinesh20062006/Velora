@@ -41,11 +41,7 @@ function AddEmergencyContact() {
           onClick={() => navigate("/dashboard")}
         />
 
-        <button
-          className="add-btn"
-        >
-          + Add Another Contact
-        </button>
+        
 
       </div>
 

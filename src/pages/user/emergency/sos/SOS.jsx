@@ -1,36 +1,104 @@
 import "./SOS.css";
+import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 
 import UserLayout from "../../../../layouts/UserLayout";
 
 function SOS() {
 
+    const [started, setStarted] = useState(false);
+
+    const [count, setCount] = useState(5);
+
+    const navigate = useNavigate();
+
+    useEffect(() => {
+
+        if (!started) return;
+
+        if (count === 0) {
+
+            navigate("/emergency-alert");
+
+            return;
+
+        }
+
+        const timer = setTimeout(() => {
+
+            setCount((prev) => prev - 1);
+
+        }, 1000);
+
+        return () => clearTimeout(timer);
+
+    }, [started, count, navigate]);
+
     return (
 
         <UserLayout>
 
-            <div className="sos">
+            <div className="sos-page">
 
                 <h1>Emergency SOS</h1>
 
                 <p>
-                    Press the SOS button only during an emergency.
-                    Your emergency contacts and nearby authorities
-                    will be notified instantly.
+
+                    Press the button below.
+
                 </p>
 
-                <button className="sos-button">
-                    SOS
-                </button>
+                {!started ? (
 
-                <div className="sos-info">
+                    <button
 
-                    <p>📍 Live Location : Enabled</p>
+                        className="sos-button"
 
-                    <p>👥 Emergency Contacts : 3</p>
+                        onClick={() => setStarted(true)}
 
-                    <p>🚓 Nearby Police : Available</p>
+                    >
 
-                </div>
+                        SOS
+
+                    </button>
+
+                ) : (
+
+                    <>
+
+                        <div className="countdown">
+
+                            {count}
+
+                        </div>
+
+                        <p>
+
+                            Sending emergency alert...
+
+                        </p>
+
+                        <button
+
+                            className="cancel-btn"
+
+                            onClick={() => {
+
+                                setStarted(false);
+
+                                setCount(5);
+
+                            }}
+
+                        >
+
+                            Cancel
+
+                        </button>
+
+                    </>
+
+                )}
 
             </div>
 

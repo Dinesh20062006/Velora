@@ -39,7 +39,7 @@ function Login() {
             Forgot Password?
           </Link>
         </div>
-        <Button text="Login" onClick={() => navigate("/emergency-contact-setup")} />
+        <Button text="Login" onClick={() => navigate("/dashboard")} />
         
         <div className="signup-link">
 

@@ -5,34 +5,79 @@ import UserLayout from "../../../../layouts/UserLayout";
 import Input from "../../../../common/Input/Input";
 import Button from "../../../../common/Button/Button";
 
+import { FaMapMarkedAlt, FaRoute } from "react-icons/fa";
+
 function SafeRoute() {
 
     return (
 
         <UserLayout>
 
-            <div className="route">
+            <div className="safe-route">
 
-                <h1>Find Safe Route</h1>
+                <h1>Safe Route</h1>
 
                 <p>
-
-                    Enter your starting location and destination
-                    to find the safest route.
-
+                    Find the safest route to your destination.
                 </p>
 
-                <Input
-                    type="text"
-                    placeholder="Current Location"
-                />
+                <div className="route-form">
 
-                <Input
-                    type="text"
-                    placeholder="Destination"
-                />
+                    <Input
+                        type="text"
+                        placeholder="Current Location"
+                    />
 
-                <Button text="Find Route" />
+                    <Input
+                        type="text"
+                        placeholder="Destination"
+                    />
+
+                    <Button text="Find Route" />
+
+                </div>
+
+                <div className="map-card">
+
+                    <FaMapMarkedAlt className="map-icon"/>
+
+                    <h2>Google Map</h2>
+
+                    <p>
+                        Map will be displayed here.
+                    </p>
+
+                </div>
+
+                <div className="route-info">
+
+                    <div className="info-card">
+
+                        <h3>Distance</h3>
+
+                        <p>4.8 km</p>
+
+                    </div>
+
+                    <div className="info-card">
+
+                        <h3>Estimated Time</h3>
+
+                        <p>12 Minutes</p>
+
+                    </div>
+
+                    <div className="info-card">
+
+                        <h3>Safety Score</h3>
+
+                        <p>95 / 100</p>
+
+                    </div>
+
+                </div>
+
+                <Button text="Start Navigation" />
 
             </div>
 

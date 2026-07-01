@@ -89,3 +89,78 @@
     color:white;
 
 }
+.sos-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:80vh;
+
+}
+
+.sos-button{
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#ff4d4d;
+
+    color:white;
+
+    font-size:60px;
+
+    cursor:pointer;
+
+}
+
+.countdown{
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:#ff4d4d;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:90px;
+
+    font-weight:bold;
+
+}
+
+.cancel-btn{
+
+    margin-top:30px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#555;
+
+    color:white;
+
+    cursor:pointer;
+
+}

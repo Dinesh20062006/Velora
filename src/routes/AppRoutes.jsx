@@ -1,6 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-// Authentication
 import Splash from "../pages/user/auth/splash/Splash";
 import Onboarding1 from "../pages/user/auth/onboarding/Onboarding1";
 import Onboarding2 from "../pages/user/auth/onboarding/Onboarding2";
@@ -11,30 +10,35 @@ import OTP from "../pages/user/auth/otp/OTP";
 import ForgotPassword from "../pages/user/auth/forgotPassword/ForgotPassword";
 import EmergencyContactSetup from "../pages/user/auth/emergencyContactSetup/EmergencyContactSetup";
 import AddEmergencyContact from "../pages/user/auth/addEmergencyContact/AddEmergencyContact";
+import EmergencyContacts from "../pages/user/auth/emergencyContacts/EmergencyContacts";
 
-// Dashboard
 import Dashboard from "../pages/user/dashboard/dashboard/Dashboard";
 
-// Emergency
 import SOS from "../pages/user/emergency/sos/SOS";
 import EmergencyAlert from "../pages/user/emergency/emergencyalert/EmergencyAlert";
 
-// Report
 import ReportIncident from "../pages/user/report/reportincident/ReportIncident";
 import UploadEvidence from "../pages/user/report/uploadevidence/UploadEvidence";
 import ReportSuccess from "../pages/user/report/reportsuccess/ReportSuccess";
 
-// Route
 import SafeRoute from "../pages/user/route/saferoute/SafeRoute";
 import RouteDetails from "../pages/user/route/routedetails/RouteDetails";
+import Navigation from "../pages/user/route/navigation/Navigation";
 
-// Safe Zones
+
 import SafeZones from "../pages/user/safezones/safezones/SafeZones";
 import SafeZoneDetails from "../pages/user/safezones/safezonedetails/SafeZoneDetails";
 
-// AI
 import AIAssistant from "../pages/user/ai/aiassistant/AIAssistant";
 import SafetyAnalysis from "../pages/user/ai/safetyanalysis/SafetyAnalysis";
+
+import Notification from "../pages/user/notification/Notification";
+import EditProfile from "../pages/user/profile/EditProfile";
+import PrivacySettings from "../pages/user/profile/PrivacySettings";
+import ProfilePage from "../pages/user/profile/ProfilePage";
+import ProfileSettings from "../pages/user/profile/ProfileSettings";
+import Support from "../pages/user/profile/Support";
+import QuerySubmitted from "../pages/user/profile/QuerySubmitted";
 
 function AppRoutes() {
 
@@ -43,9 +47,6 @@ function AppRoutes() {
         <BrowserRouter>
 
             <Routes>
-
-                {/* Authentication */}
-
                 <Route path="/" element={<Splash />} />
 
                 <Route path="/onboarding1" element={<Onboarding1 />} />
@@ -58,45 +59,38 @@ function AppRoutes() {
 
                 <Route path="/forgot-password" element={<ForgotPassword />} />
 
-                <Route
-                    path="/emergency-contact-setup"
-                    element={<EmergencyContactSetup />}
-                />
+                <Route path="/emergency-contact-setup" element={<EmergencyContactSetup />}/>
+                <Route path="/emergency-contacts" element={<EmergencyContacts />} />
 
-                <Route
-                    path="/add-emergency-contact"
-                    element={<AddEmergencyContact />}
-                />
-
-                {/* Dashboard */}
+                <Route path="/add-emergency-contact"  element={<AddEmergencyContact />} />
 
                 <Route path="/dashboard" element={<Dashboard />} />
 
-                {/* Emergency */}
-
                 <Route path="/sos" element={<SOS />} />
                 <Route path="/emergency-alert" element={<EmergencyAlert />} />
-
-                {/* Report */}
 
                 <Route path="/report" element={<ReportIncident />} />
                 <Route path="/upload-evidence" element={<UploadEvidence />} />
                 <Route path="/report-success" element={<ReportSuccess />} />
 
-                {/* Safe Route */}
-
                 <Route path="/safe-route" element={<SafeRoute />} />
                 <Route path="/route-details" element={<RouteDetails />} />
 
-                {/* Safe Zones */}
-
                 <Route path="/safe-zones" element={<SafeZones />} />
                 <Route path="/safe-zone-details" element={<SafeZoneDetails />} />
-
-                {/* AI */}
+                <Route path="/navigate" element={<Navigation />} />
 
                 <Route path="/ai" element={<AIAssistant />} />
                 <Route path="/ai-analysis" element={<SafetyAnalysis />} />
+
+                <Route path="/notification" element={<Notification />} />
+
+                <Route path="/edit-profile" element={<EditProfile />} />
+                <Route path="/privacy" element={<PrivacySettings />} />
+                <Route path="/profile" element={<ProfilePage />} />
+                <Route path="/profile-settings" element={<ProfileSettings />} />
+                <Route path="/support" element={<Support />} />
+                <Route path="/query-submitted" element={<QuerySubmitted />} />
 
             </Routes>
 

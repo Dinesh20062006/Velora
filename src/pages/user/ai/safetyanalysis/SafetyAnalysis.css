@@ -1,16 +1,10 @@
 .analysis{
 
-    max-width:700px;
+    max-width:900px;
 
     margin:auto;
 
     padding:30px;
-
-    display:flex;
-
-    flex-direction:column;
-
-    gap:20px;
 
 }
 
@@ -18,40 +12,166 @@
 
     color:white;
 
+    margin-bottom:10px;
+
 }
 
-.analysis-card{
+.location{
 
-    padding:20px;
+    color:#D8D8F5;
 
-    border-radius:15px;
+    margin-bottom:25px;
+
+}
+
+.analysis-frame{
+
+    padding:25px;
+
+    border-radius:20px;
 
     background:rgba(255,255,255,.08);
 
     border:1px solid rgba(255,255,255,.12);
 
+    margin-bottom:25px;
+
 }
 
-.analysis-card h2{
+.analysis-frame h2{
 
     color:white;
 
-    margin-bottom:10px;
+    margin-bottom:20px;
 
 }
 
-.analysis-card span{
+.analysis-placeholder{
 
-    color:#00E676;
+    height:280px;
+
+    border:2px dashed #6C63FF;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#BFA8FF;
 
     font-size:22px;
 
-    font-weight:bold;
+}
+
+.statistics{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:30px;
 
 }
 
-.analysis-card p{
+.card{
+
+    flex:1;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.card h1{
+
+    font-size:60px;
+
+    color:white;
+
+}
+
+.card p{
 
     color:#D8D8F5;
+
+}
+
+.small-cards{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.mini-card{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:15px;
+
+    padding:18px;
+
+    text-align:center;
+
+}
+
+.mini-card h2{
+
+    color:#00E676;
+
+    margin-bottom:8px;
+
+}
+
+.mini-card p{
+
+    color:#D8D8F5;
+
+}
+
+.insight{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:15px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    color:white;
+
+}
+
+@media(max-width:768px){
+
+    .statistics{
+
+        flex-direction:column;
+
+    }
 
 }
