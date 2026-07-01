@@ -4,11 +4,11 @@ import UserLayout from "../../../../layouts/UserLayout";
 
 import Input from "../../../../common/Input/Input";
 import Button from "../../../../common/Button/Button";
-
+import {useNavigate} from "react-router-dom";
 import { FaMapMarkedAlt, FaRoute } from "react-icons/fa";
 
 function SafeRoute() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -33,7 +33,7 @@ function SafeRoute() {
                         placeholder="Destination"
                     />
 
-                    <Button text="Find Route" />
+                    <Button text="Find Route" onClick={() => navigate("/route-details")} />
 
                 </div>
 
@@ -77,7 +77,7 @@ function SafeRoute() {
 
                 </div>
 
-                <Button text="Start Navigation" />
+                <Button text="Start Navigation" onClick={() => navigate("/navigate")} />
 
             </div>
 

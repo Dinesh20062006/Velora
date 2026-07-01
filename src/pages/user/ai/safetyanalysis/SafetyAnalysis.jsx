@@ -74,7 +74,7 @@ function SafetyAnalysis() {
 
                 </div>
 
-                <h2>AI Insights</h2>
+                <h2 style={{ color :"white" }}>AI Insights</h2>
 
                 <div className="insight">
 

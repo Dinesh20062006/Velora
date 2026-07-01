@@ -45,7 +45,7 @@ function Onboarding3() {
 
         <button
           className="next-btn"
-          onClick={() => navigate("/signup")}
+          onClick={() => navigate("/login")}
         >
           Get Started
         </button>

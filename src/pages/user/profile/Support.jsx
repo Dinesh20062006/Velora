@@ -83,7 +83,7 @@ function Support() {
             placeholder="+91 9876543210"
           />
 
-          <button className="submit-btn">
+          <button className="submit-btn" onClick={() => navigate("/query-submitted")}>
 
             <FiSend />
 

@@ -1,8 +1,9 @@
 import "./EmergencyContacts.css";
-
+import { useNavigate } from "react-router-dom";
 import { FaPhoneAlt, FaUserCircle } from "react-icons/fa";
 
 function EmergencyContacts() {
+  const navigate = useNavigate();
   return (
 
     <div className="emergency-contacts">
@@ -52,7 +53,7 @@ function EmergencyContacts() {
 
       </div>
 
-      <button className="manage-btn">
+      <button className="manage-btn" onClick={() => navigate("/emergency-contacts")}>
         Manage Contacts
       </button>
 

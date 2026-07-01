@@ -1,5 +1,5 @@
 import "./RecentAlerts.css";
-
+import { useNavigate } from "react-router-dom";
 import {
   FaBell,
   FaExclamationTriangle,
@@ -7,6 +7,7 @@ import {
 } from "react-icons/fa";
 
 function RecentAlerts() {
+  const navigate = useNavigate();
   return (
 
     <div className="recent-alerts">
@@ -59,7 +60,7 @@ function RecentAlerts() {
 
       </div>
 
-      <button className="view-btn">
+      <button className="view-btn" onClick={() => navigate("/notification")}>
         View All Alerts
       </button>
 

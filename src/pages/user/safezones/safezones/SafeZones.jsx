@@ -2,9 +2,9 @@ import "./SafeZones.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 import Button from "../../../../common/Button/Button";
-
+import {useNavigate} from "react-router-dom";
 function SafeZones() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -42,7 +42,7 @@ function SafeZones() {
 
                 </div>
 
-                <Button text="View Details"/>
+                <Button text="View Details" onClick={() => navigate("/safe-zone-details")} />
 
             </div>
 

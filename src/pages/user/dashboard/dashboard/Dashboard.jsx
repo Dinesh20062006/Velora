@@ -6,7 +6,6 @@ import UserLayout from "../../../../layouts/UserLayout";
 import Header from "../header/Header";
 import SafetyScore from "../safetyscore/SafetyScore";
 import SOSCard from "../soscard/SOSCard";
-import QuickActions from "../quickactions/QuickActions";
 import NearbySafeZones from "../nearbysafezones/NearbySafeZones";
 import EmergencyContacts from "../emergencycontacts/EmergencyContacts";
 import RecentAlerts from "../recentalerts/RecentAlerts";
@@ -21,7 +20,6 @@ function Dashboard() {
           <SafetyScore />
           
        </div>
-        <QuickActions />
         <div className="dashboard-row">
           <NearbySafeZones />
           <EmergencyContacts />

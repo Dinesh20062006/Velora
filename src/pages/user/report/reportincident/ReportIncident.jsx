@@ -3,9 +3,9 @@ import "./ReportIncident.css";
 import UserLayout from "../../../../layouts/UserLayout";
 import Input from "../../../../common/Input/Input";
 import Button from "../../../../common/Button/Button";
-
+import {useNavigate} from "react-router-dom";
 function ReportIncident() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -38,9 +38,9 @@ function ReportIncident() {
                     placeholder="Describe the incident..."
                 ></textarea>
 
-                <Button text="Upload Evidence" />
+                <Button text="Upload Evidence" onClick={() => navigate("/upload-evidence")} />
 
-                <Button text="Submit Report" />
+                <Button text="Submit Report" onClick={() => navigate("/report-success")} />
 
             </div>
 

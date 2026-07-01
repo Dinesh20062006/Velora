@@ -75,10 +75,11 @@ function AppRoutes() {
 
                 <Route path="/safe-route" element={<SafeRoute />} />
                 <Route path="/route-details" element={<RouteDetails />} />
-
+                <Route path="/navigate" element={<Navigation />} />
+                
                 <Route path="/safe-zones" element={<SafeZones />} />
                 <Route path="/safe-zone-details" element={<SafeZoneDetails />} />
-                <Route path="/navigate" element={<Navigation />} />
+               
 
                 <Route path="/ai" element={<AIAssistant />} />
                 <Route path="/ai-analysis" element={<SafetyAnalysis />} />

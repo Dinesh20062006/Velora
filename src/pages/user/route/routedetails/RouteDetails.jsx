@@ -1,11 +1,11 @@
 import "./RouteDetails.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
-
+import {useNavigate} from "react-router-dom";
 import Button from "../../../../common/Button/Button";
 
 function RouteDetails() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -38,7 +38,7 @@ function RouteDetails() {
 
                 </div>
 
-                <Button text="Start Navigation" />
+                <Button text="Start Navigation" onClick={() => navigate("/navigate")} />
 
             </div>
 

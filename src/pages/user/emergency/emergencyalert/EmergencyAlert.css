@@ -100,11 +100,21 @@
 
 }
 
-.back-btn{
+.back-dashboard-btn{
 
-    margin-top:35px;
+    display:flex;
 
-    padding:14px 35px;
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    width:240px;
+
+    height:55px;
+
+    margin:40px auto;
 
     border:none;
 
@@ -114,7 +124,9 @@
 
     color:white;
 
-    font-size:16px;
+    font-size:18px;
+
+    font-weight:600;
 
     cursor:pointer;
 
@@ -122,8 +134,8 @@
 
 }
 
-.back-btn:hover{
+.back-dashboard-btn:hover{
 
-    background:#564DFF;
+    background:#5648f5;
 
 }

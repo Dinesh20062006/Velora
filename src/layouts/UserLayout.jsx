@@ -1,6 +1,7 @@
 import Navbar from "../common/Navbar/Navbar";
 import Sidebar from "../common/Sidebar/Sidebar";
 import "./UserLayout.css";
+import Back from "../common/BackButton/BackButton";
 
 function UserLayout({ children }) {
   return (
@@ -8,6 +9,7 @@ function UserLayout({ children }) {
       <Navbar />
       <div className="layout-body">
         <Sidebar />
+        
         <main className="layout-content">
           {children}
         </main>

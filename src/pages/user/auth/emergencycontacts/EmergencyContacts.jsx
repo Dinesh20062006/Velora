@@ -1,7 +1,7 @@
 import "./EmergencyContacts.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
-import Button from "../../../../common/Button/Button";
+import { useNavigate } from "react-router-dom";
 
 import {
     FaUserCircle,
@@ -11,6 +11,33 @@ import {
 } from "react-icons/fa";
 
 function EmergencyContacts() {
+
+    const navigate = useNavigate();
+
+    const contacts = [
+
+        {
+            id: 1,
+            name: "Mom",
+            phone: "+91 9876543210",
+            type: "Primary Contact"
+        },
+
+        {
+            id: 2,
+            name: "Brother",
+            phone: "+91 9876543211",
+            type: "Emergency Contact"
+        },
+
+        {
+            id: 3,
+            name: "Best Friend",
+            phone: "+91 9876543212",
+            type: "Emergency Contact"
+        }
+
+    ];
 
     return (
 
@@ -22,81 +49,49 @@ function EmergencyContacts() {
 
                     <h1>Emergency Contacts</h1>
 
-                    <Button text="Add Contact"/>
+                    <button
+                        className="add-contact-btn"
+                        onClick={() => navigate("/add-emergency-contact")}
+                    >
+
+                        <FaPlus />
+
+                        Add Contact
+
+                    </button>
 
                 </div>
 
-                <div className="contact-card">
+                {contacts.map((contact) => (
 
-                    <FaUserCircle className="contact-icon"/>
+                    <div
+                        className="contact-card"
+                        key={contact.id}
+                    >
 
-                    <div className="contact-info" style={{ color: "#ffffff" }}>
+                        <FaUserCircle className="contact-icon" />
 
-                        <h2>Mom</h2>
+                        <div className="contact-info">
 
-                        <p>+91 9876543210</p>
+                            <h2>{contact.name}</h2>
 
-                        <span>Primary Contact</span>
+                            <p>{contact.phone}</p>
 
-                    </div>
+                            <span>{contact.type}</span>
 
-                    <div className="contact-actions">
+                        </div>
 
-                        <FaPhoneAlt className="call-icon"/>
+                        <div className="contact-actions">
 
-                        <FaTrash className="delete-icon"/>
+                            <FaPhoneAlt className="call-icon" />
 
-                    </div>
+                            <FaTrash className="delete-icon" />
 
-                </div>
-
-                <div className="contact-card">
-
-                    <FaUserCircle className="contact-icon"/>
-
-                    <div className="contact-info">
-
-                        <h2>Brother</h2>
-
-                        <p>+91 9876543211</p>
-
-                        <span>Emergency Contact</span>
+                        </div>
 
                     </div>
 
-                    <div className="contact-actions">
-
-                        <FaPhoneAlt className="call-icon"/>
-
-                        <FaTrash className="delete-icon"/>
-
-                    </div>
-
-                </div>
-
-                <div className="contact-card">
-
-                    <FaUserCircle className="contact-icon"/>
-
-                    <div className="contact-info">
-
-                        <h2>Best Friend</h2>
-
-                        <p>+91 9876543212</p>
-
-                        <span>Emergency Contact</span>
-
-                    </div>
-
-                    <div className="contact-actions">
-
-                        <FaPhoneAlt className="call-icon"/>
-
-                        <FaTrash className="delete-icon"/>
-
-                    </div>
-
-                </div>
+                ))}
 
             </div>
 

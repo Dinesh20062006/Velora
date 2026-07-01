@@ -5,9 +5,9 @@ import UserLayout from "../../../../layouts/UserLayout";
 import Button from "../../../../common/Button/Button";
 
 import { FaCheckCircle } from "react-icons/fa";
-
+import {useNavigate} from "react-router-dom";
 function ReportSuccess() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -36,7 +36,7 @@ function ReportSuccess() {
 
                 </div>
 
-                <Button text="Back to Dashboard"/>
+                <Button text="Back to Dashboard" onClick={() => navigate("/dashboard")} />
 
             </div>
 

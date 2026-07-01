@@ -3,7 +3,7 @@ import "./Navigation.css";
 import UserLayout from "../../../../layouts/UserLayout";
 
 import Button from "../../../../common/Button/Button";
-
+import {useNavigate} from "react-router-dom";
 import {
     FaArrowLeft,
     FaMapMarkerAlt,
@@ -12,7 +12,7 @@ import {
 } from "react-icons/fa";
 
 function Navigation() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -80,7 +80,7 @@ function Navigation() {
 
                 </div>
 
-                <Button text="End Navigation"/>
+                <Button text="End Navigation" onClick={() => navigate("/safe-route")} />
 
             </div>
 

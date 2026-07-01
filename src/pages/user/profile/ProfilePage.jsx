@@ -96,21 +96,8 @@ function ProfilePage() {
 
                     </div>
 
-                    <div className="menu-item" onClick={()=>navigate("/safe-route")}>
-
-                        <div className="menu-left">
-
-                            <FiMapPin className="menu-icon"/>
-
-                            <span>Live Tracking</span>
-
-                        </div>
-
-                        <FiChevronRight/>
-
-                    </div>
-
-                    <div className="menu-item" onClick={()=>navigate("/notifications")}>
+                   
+                    <div className="menu-item" onClick={()=>navigate("/notification")}>
 
                         <div className="menu-left">
 
@@ -148,7 +135,7 @@ function ProfilePage() {
 
                     </div>
 
-                    <div className="menu-item" onClick={()=>navigate("/privacy-settings")}>
+                    <div className="menu-item" onClick={()=>navigate("/privacy")}>
 
                         <div className="menu-left">
 
@@ -162,14 +149,14 @@ function ProfilePage() {
 
                     </div>
 
-                    <div className="menu-item">
+                    <div className="menu-item" onClick={()=>navigate("/profile-settings")}>
 
                         <div className="menu-left">
 
                             <FiSettings className="menu-icon"/>
 
                             <span>App Settings</span>
-
+                            
                         </div>
 
                         <FiChevronRight/>
@@ -181,7 +168,7 @@ function ProfilePage() {
                
 
             </div>
-
+       
         </UserLayout>
 
     );

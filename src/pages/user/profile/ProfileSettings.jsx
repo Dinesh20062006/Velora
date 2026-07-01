@@ -170,7 +170,7 @@ function ProfileSettings() {
 
                 </h3>
 
-                <div className="settings-card">
+                <div className="settings-card" onClick={()=>navigate("/support")}>
 
                     <div className="setting-item">
 

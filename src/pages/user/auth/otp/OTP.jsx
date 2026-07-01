@@ -4,14 +4,14 @@ import { useNavigate } from "react-router-dom";
 import otpImage from "../../../../assets/images/otp-banner.png";
 
 import Button from "../../../../common/Button/Button";
-
 function OTP() {
   const navigate = useNavigate();
   return (
+    
     <div className="otp">
 
       <div className="otp-container">
-
+        
         <img
           src={otpImage}
           alt="OTP Verification"
@@ -44,6 +44,15 @@ function OTP() {
 
           <Link to="#">
             Resend OTP
+          </Link>
+
+        </div>
+        <div className="resend">
+
+          Back to Sign Up?
+
+          <Link to="/signup">
+            Sign up
           </Link>
 
         </div>

@@ -3,8 +3,10 @@ import "./EmergencyAlert.css";
 import UserLayout from "../../../../layouts/UserLayout";
 
 import { FaCheckCircle, FaUserCircle } from "react-icons/fa";
-
+import { useNavigate } from "react-router-dom";
 function EmergencyAlert() {
+
+    const navigate = useNavigate();
 
     return (
 
@@ -58,9 +60,12 @@ function EmergencyAlert() {
 
                 </div>
 
-                <button className="back-btn">
-                    Back to Dashboard
-                </button>
+               <button
+    className="back-dashboard-btn"
+    onClick={() => navigate("/dashboard")}
+>
+    Back to Dashboard
+</button>
 
             </div>
 

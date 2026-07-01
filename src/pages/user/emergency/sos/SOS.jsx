@@ -1,20 +1,14 @@
-import "./SOS.css";
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-
-import UserLayout from "../../../../layouts/UserLayout";
+import "./SOS.css";
 
 function SOS() {
 
-    const [started, setStarted] = useState(false);
+    const navigate = useNavigate();
 
     const [count, setCount] = useState(5);
 
-    const navigate = useNavigate();
-
     useEffect(() => {
-
-        if (!started) return;
 
         if (count === 0) {
 
@@ -26,83 +20,54 @@ function SOS() {
 
         const timer = setTimeout(() => {
 
-            setCount((prev) => prev - 1);
+            setCount(count - 1);
 
         }, 1000);
 
         return () => clearTimeout(timer);
 
-    }, [started, count, navigate]);
+    }, [count, navigate]);
 
     return (
 
-        <UserLayout>
+        <div className="sos-page">
 
-            <div className="sos-page">
+            <div className="sos-card">
+
+                <div className="sos-circle">
+
+                    {count}
+
+                </div>
 
                 <h1>Emergency SOS</h1>
 
                 <p>
 
-                    Press the button below.
+                    Emergency alert will be sent in
+
+                    <strong> {count} seconds</strong>
 
                 </p>
 
-                {!started ? (
+                <p className="cancel-text">
 
-                    <button
+                    Stay calm. Your trusted contacts will be notified shortly.
 
-                        className="sos-button"
+                </p>
 
-                        onClick={() => setStarted(true)}
+                <button
+                    className="cancel-btn"
+                    onClick={() => navigate("/dashboard")}
+                >
 
-                    >
+                    Cancel SOS
 
-                        SOS
-
-                    </button>
-
-                ) : (
-
-                    <>
-
-                        <div className="countdown">
-
-                            {count}
-
-                        </div>
-
-                        <p>
-
-                            Sending emergency alert...
-
-                        </p>
-
-                        <button
-
-                            className="cancel-btn"
-
-                            onClick={() => {
-
-                                setStarted(false);
-
-                                setCount(5);
-
-                            }}
-
-                        >
-
-                            Cancel
-
-                        </button>
-
-                    </>
-
-                )}
+                </button>
 
             </div>
 
-        </UserLayout>
+        </div>
 
     );
 

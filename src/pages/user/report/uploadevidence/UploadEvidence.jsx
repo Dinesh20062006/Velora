@@ -2,9 +2,9 @@ import "./UploadEvidence.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 import Button from "../../../../common/Button/Button";
-
+import {useNavigate} from "react-router-dom";
 function UploadEvidence() {
-
+    const navigate = useNavigate();
     return (
 
         <UserLayout>
@@ -37,7 +37,7 @@ function UploadEvidence() {
 
                 <Button text="Upload Files" />
 
-                <Button text="Continue" />
+                <Button text="Continue to report" onClick={() => navigate("/report")} />
 
             </div>
 

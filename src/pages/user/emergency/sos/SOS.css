@@ -1,133 +1,40 @@
-.sos{
+.sos-page{
 
-    min-height:100vh;
+    height:100vh;
 
     display:flex;
-
-    flex-direction:column;
 
     justify-content:center;
 
     align-items:center;
 
-    text-align:center;
+    background:#22175b;
+
+}
+
+.sos-card{
+
+    width:420px;
 
     padding:40px;
 
-}
-
-.sos h1{
-
-    color:white;
-
-    font-size:42px;
-
-    margin-bottom:20px;
-
-}
-
-.sos p{
-
-    color:#D8D8F5;
-
-    max-width:500px;
-
-    line-height:30px;
-
-}
-
-.sos-button{
-
-    width:200px;
-
-    height:200px;
-
-    margin:40px 0;
-
-    border:none;
-
-    border-radius:50%;
-
-    background:linear-gradient(135deg,#FF3B30,#FF6B6B);
-
-    color:white;
-
-    font-size:48px;
-
-    font-weight:bold;
-
-    cursor:pointer;
-
-    box-shadow:0 0 40px rgba(255,59,48,.45);
-
-    transition:.3s;
-
-}
-
-.sos-button:hover{
-
-    transform:scale(1.05);
-
-}
-
-.sos-info{
+    text-align:center;
 
     background:rgba(255,255,255,.08);
 
-    padding:20px 35px;
-
-    border-radius:18px;
+    border-radius:20px;
 
     border:1px solid rgba(255,255,255,.12);
 
 }
 
-.sos-info p{
+.sos-circle{
 
-    margin:10px 0;
+    width:180px;
 
-    color:white;
+    height:180px;
 
-}
-.sos-page{
-
-    display:flex;
-
-    flex-direction:column;
-
-    justify-content:center;
-
-    align-items:center;
-
-    min-height:80vh;
-
-}
-
-.sos-button{
-
-    width:220px;
-
-    height:220px;
-
-    border-radius:50%;
-
-    border:none;
-
-    background:#ff4d4d;
-
-    color:white;
-
-    font-size:60px;
-
-    cursor:pointer;
-
-}
-
-.countdown{
-
-    width:220px;
-
-    height:220px;
+    margin:auto;
 
     border-radius:50%;
 
@@ -135,32 +42,88 @@
 
     color:white;
 
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    font-size:90px;
+    font-size:70px;
 
     font-weight:bold;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    animation:pulse 1s infinite;
+
+}
+
+.sos-card h1{
+
+    color:white;
+
+    margin:25px 0 10px;
+
+}
+
+.sos-card p{
+
+    color:#ddd;
+
+    line-height:1.6;
+
+}
+
+.cancel-text{
+
+    margin:20px 0;
 
 }
 
 .cancel-btn{
 
-    margin-top:30px;
+    margin-top:20px;
 
-    padding:15px 40px;
+    width:auto;
+
+    padding:15px;
 
     border:none;
 
     border-radius:12px;
 
-    background:#555;
+    background:#6C63FF;
 
     color:white;
 
     cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.cancel-btn:hover{
+
+    background:#5548e5;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
 
 }

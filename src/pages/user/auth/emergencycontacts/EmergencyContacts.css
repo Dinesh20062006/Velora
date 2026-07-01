@@ -113,3 +113,34 @@
     cursor:pointer;
 
 }
+.add-contact-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#6C63FF;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.add-contact-btn:hover{
+
+    background:#5648f5;
+
+}
