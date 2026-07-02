@@ -9,8 +9,7 @@ function UserLayout({ children }) {
       <Navbar />
       <div className="layout-body">
         <Sidebar />
-        
-        <main className="layout-content">
+          <main className="layout-content">
           {children}
         </main>
       </div>

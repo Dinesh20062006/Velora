@@ -9,7 +9,6 @@ import SOSCard from "../soscard/SOSCard";
 import NearbySafeZones from "../nearbysafezones/NearbySafeZones";
 import EmergencyContacts from "../emergencycontacts/EmergencyContacts";
 import RecentAlerts from "../recentalerts/RecentAlerts";
-
 function Dashboard() {
   return (
      <UserLayout>
@@ -18,8 +17,7 @@ function Dashboard() {
         <div className="dashboard-row">
           <SOSCard />
           <SafetyScore />
-          
-       </div>
+        </div>
         <div className="dashboard-row">
           <NearbySafeZones />
           <EmergencyContacts />

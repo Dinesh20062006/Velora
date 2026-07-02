@@ -1,6 +1,5 @@
 import "./Header.css";
 import { MdArrowBack, MdArrowBackIos } from "react-icons/md";
-
 function Header(){
     return(
         <div className="header">

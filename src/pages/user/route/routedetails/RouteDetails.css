@@ -1,49 +1,25 @@
 .route-details{
-
     max-width:700px;
-
     margin:auto;
-
     padding:30px;
-
     display:flex;
-
     flex-direction:column;
-
     gap:20px;
-
 }
-
 .route-details h1{
-
     color:white;
-
     margin-bottom:10px;
-
 }
-
 .route-card{
-
     padding:20px;
-
     border-radius:15px;
-
     background:rgba(255,255,255,.08);
-
     border:1px solid rgba(255,255,255,.12);
-
-}
-
+ }
 .route-card h3{
-
     color:white;
-
     margin-bottom:10px;
-
 }
-
 .route-card p{
-
     color:#D8D8F5;
-
 }

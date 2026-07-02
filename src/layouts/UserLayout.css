@@ -1,25 +1,13 @@
 .user-layout{
-
     min-height:100vh;
-
 }
-
 .layout-body{
-
     display:flex;
-
     margin-top:70px;
-
 }
-
 .layout-content{
-
     flex:1;
-
     margin-left:260px;
-
     padding:30px;
-
     min-height:calc(100vh - 70px);
-
 }

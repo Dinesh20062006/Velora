@@ -16,76 +16,39 @@ import BackButton from "../../../../common/BackButton/BackButton";
 function Navigation() {
     const navigate = useNavigate();
     return (
-
         <UserLayout>
             <BackButton />
             <div className="navigation">
-
                 <div className="navigation-header">
-
-
                     <h1>Navigation</h1>
-
                 </div>
-
-                
-
-                <div className="map-container">
-
+               <div className="map-container">
                     <img src={loginImage} alt="Map" className="map-image" />
-
                 </div>
-
                 <div className="next-turn">
-
                     <FaMapMarkerAlt className="turn-icon"/>
-
                     <div>
-
                         <h3>Next Turn</h3>
-
                         <p>Turn Left after 200 m</p>
-
-                    </div>
-
+                  </div>
                 </div>
-
                 <div className="navigation-info">
-
                     <div className="info-box">
-
                         <h3>Distance Left</h3>
-
                         <p>3.6 km</p>
-
                     </div>
-
-                    <div className="info-box">
-
+                   <div className="info-box">
                         <h3>Estimated Time</h3>
-
-                        <p>9 min</p>
-
+                       <p>9 min</p>
                     </div>
-
                     <div className="info-box">
-
-                        <h3>Safety Score</h3>
-
+                       <h3>Safety Score</h3>
                         <p>95 / 100</p>
-
                     </div>
-
                 </div>
-
                 <Button text="End Navigation" onClick={() => navigate("/safe-route")} />
-
             </div>
-
         </UserLayout>
-
     );
-
 }
-
 export default Navigation;

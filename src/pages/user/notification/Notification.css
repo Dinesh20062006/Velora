@@ -3,14 +3,12 @@
     margin:auto;
     padding:30px;
 }
-
 .notify-header{
     display:flex;
     align-items:center;
     gap:15px;
     margin-bottom:25px;
 }
-
 .notify-back-btn{
     width:40px;
     height:40px;
@@ -20,16 +18,13 @@
     color:white;
     cursor:pointer;
 }
-
 .notify-header h1,
 .notify-section-title{
     color:white;
 }
-
 .notify-menu-box{
     margin:15px 0;
 }
-
 .notify-menu-item{
     display:flex;
     justify-content:space-between;
@@ -40,29 +35,24 @@
     border-radius:15px;
     cursor:pointer;
 }
-
 .notify-menu-left{
     display:flex;
     gap:15px;
     align-items:flex-start;
 }
-
 .notify-menu-icon{
     font-size:26px;
     color:#6C63FF;
 }
-
 .notify-menu-left h3{
     color:white;
     margin-bottom:5px;
 }
-
 .notify-menu-left p,
 .notify-menu-left span{
     color:#d1d5db;
     font-size:14px;
 }
-
 .notify-chev-btn{
     border:none;
     background:none;

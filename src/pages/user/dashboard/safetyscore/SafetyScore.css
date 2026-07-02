@@ -1,75 +1,38 @@
 .safety-score{
-
     flex:1;
-
     min-width:300px;
-
     padding:25px;
-
     border-radius:20px;
-
     background:rgba(255,255,255,.08);
-
     backdrop-filter:blur(15px);
-
     border:1px solid rgba(255,255,255,.12);
-
     text-align:center;
-
 }
-
 .safety-score h2{
-
     color:white;
-
     margin-bottom:20px;
-
 }
-
 .score-circle{
-
     width:140px;
-
     height:140px;
-
     margin:auto;
-
     border-radius:50%;
-
     border:8px solid #00E676;
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     margin-bottom:20px;
-
 }
-
 .score-circle span{
-
     color:white;
-
     font-size:42px;
-
     font-weight:bold;
-
 }
-
 .safety-score h3{
-
     color:#00E676;
-
     margin-bottom:12px;
-
 }
-
 .safety-score p{
-
     color:#D8D8F5;
-
     line-height:28px;
-
 }

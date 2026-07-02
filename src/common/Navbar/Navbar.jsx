@@ -5,17 +5,13 @@ function Navbar() {
   const navigate = useNavigate();
   return (
     <nav className="navbar">
-      
       <div className="navbar-logo">
         <h2>Velora</h2>
       </div>
-
-      
       <div className="navbar-right">
         <FaBell className="nav-icon" onClick={() => navigate("/notification")} />
         <FaUserCircle className="profile-icon" onClick={() => navigate("/profile")} />
       </div>
-
     </nav>
   );
 }
