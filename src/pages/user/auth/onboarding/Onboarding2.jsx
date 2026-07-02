@@ -11,7 +11,7 @@ function Onboarding2() {
       </div>
       <div className="onboarding-content">
         <h1>Share Your Live Location</h1>
-        <p>Let your trusted contacts track your location in real time whenever you need help.</p>
+        <p>Let your trusted contacts share your location in real time whenever you need help.</p>
       </div>
       <div className="buttons">
         <button className="previous-btn" onClick={() => navigate("/onboarding1")}>← Previous</button>

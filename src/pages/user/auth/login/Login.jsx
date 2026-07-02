@@ -40,7 +40,7 @@ function Login() {
           <Link to="/signup">Sign Up</Link>
         </div>
 
-        <div className="signup-link">
+        <div className="signup-link" onClick={() => navigate("/police")}>
           Looking for Police Portal? 
           <Link>Click Here</Link>
         </div>

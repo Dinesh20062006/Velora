@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Splash from "../pages/user/auth/splash/Splash";
@@ -40,6 +41,13 @@ import ProfileSettings from "../pages/user/profile/ProfileSettings";
 import Support from "../pages/user/profile/Support";
 import QuerySubmitted from "../pages/user/profile/QuerySubmitted";
 
+function PoliceRedirect() {
+    useEffect(() => {
+        window.location.href = "/police";
+    }, []);
+    return null;
+}
+
 function AppRoutes() {
 
     return (
@@ -56,7 +64,6 @@ function AppRoutes() {
                 <Route path="/login" element={<Login />} />
                 <Route path="/signup" element={<Signup />} />
                 <Route path="/otp" element={<OTP />} />
-
                 <Route path="/forgot-password" element={<ForgotPassword />} />
 
                 <Route path="/emergency-contact-setup" element={<EmergencyContactSetup />}/>
