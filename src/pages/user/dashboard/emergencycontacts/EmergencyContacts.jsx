@@ -1,4 +1,3 @@
-import "./EmergencyContacts.css";
 import { useNavigate } from "react-router-dom";
 import { FaPhoneAlt, FaUserCircle } from "react-icons/fa";
 function EmergencyContacts() {

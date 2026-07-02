@@ -1,4 +1,3 @@
-import "./SafeRoute.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 

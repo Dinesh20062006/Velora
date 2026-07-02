@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-import "./AddEmergencyContact.css";
 
 import Button from "../../../../common/Button/Button";
 import Input from "../../../../common/Input/Input";

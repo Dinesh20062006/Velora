@@ -1,4 +1,3 @@
-import "./Navigation.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 import loginImage from "../../../../assets/images/map.jpeg";

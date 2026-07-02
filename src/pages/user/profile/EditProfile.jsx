@@ -1,4 +1,3 @@
-import "./EditProfile.css";
 
 import UserLayout from "../../../layouts/UserLayout";
 

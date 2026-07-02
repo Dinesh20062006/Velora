@@ -1,6 +1,5 @@
 import Navbar from "../common/Navbar/Navbar";
 import Sidebar from "../common/Sidebar/Sidebar";
-import "./UserLayout.css";
 import Back from "../common/BackButton/BackButton";
 
 function UserLayout({ children }) {

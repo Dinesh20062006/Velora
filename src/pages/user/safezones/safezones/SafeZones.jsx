@@ -1,4 +1,3 @@
-import "./SafeZones.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 import Button from "../../../../common/Button/Button";

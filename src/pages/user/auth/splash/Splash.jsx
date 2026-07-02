@@ -1,5 +1,4 @@
 import React from 'react'
-import "./Splash.css"
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import logo from "../../../../assets/images/splash-background.png";

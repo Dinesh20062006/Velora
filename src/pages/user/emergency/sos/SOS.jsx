@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import "./SOS.css";
 function SOS() {
     const navigate = useNavigate();
     const [count, setCount] = useState(5);

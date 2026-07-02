@@ -1,4 +1,3 @@
-import "./NearbySafeZones.css";
 import {FaHospital,FaShieldAlt,FaUniversity} from "react-icons/fa";
 function NearbySafeZones() {
   return (

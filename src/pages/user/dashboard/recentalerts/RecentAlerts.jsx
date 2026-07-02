@@ -1,4 +1,3 @@
-import "./RecentAlerts.css";
 import { useNavigate } from "react-router-dom";
 import {FaBell,FaExclamationTriangle,FaMapMarkerAlt} from "react-icons/fa";
 function RecentAlerts() {

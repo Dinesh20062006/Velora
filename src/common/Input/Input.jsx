@@ -1,4 +1,3 @@
-import "./Input.css";
 
 function Input({ type, placeholder, value, onChange }) {
   return (

@@ -1,4 +1,3 @@
-import "./ForgotPassword.css";
 import { useNavigate } from "react-router-dom";
 
 import forgotImage from "../../../../assets/images/forgot-password.png";

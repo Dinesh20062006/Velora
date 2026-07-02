@@ -1,4 +1,3 @@
-import "./Login.css";
 import { Link } from "react-router-dom";
 import loginImage from "../../../../assets/images/login-banner.png";
 import { useNavigate } from "react-router-dom";

@@ -1,4 +1,3 @@
-import "./RouteDetails.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 import {useNavigate} from "react-router-dom";

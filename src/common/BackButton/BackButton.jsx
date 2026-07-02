@@ -1,4 +1,3 @@
-import "./BackButton.css";
 import { FiArrowLeft } from "react-icons/fi";
 import { useNavigate } from "react-router-dom";
 

@@ -1,4 +1,3 @@
-import "./SafetyAnalysis.css";
 import {useNavigate} from "react-router-dom";
 import UserLayout from "../../../../layouts/UserLayout";
 

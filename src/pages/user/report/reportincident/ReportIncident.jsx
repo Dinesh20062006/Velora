@@ -1,4 +1,3 @@
-import "./ReportIncident.css";
 
 import UserLayout from "../../../../layouts/UserLayout";
 import Input from "../../../../common/Input/Input";

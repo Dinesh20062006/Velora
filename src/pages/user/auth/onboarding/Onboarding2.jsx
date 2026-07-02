@@ -1,4 +1,3 @@
-import "./Onboarding2.css";
 import { useNavigate } from "react-router-dom";
 import image from "../../../../assets/images/onboarding-2.png";
 function Onboarding2() {

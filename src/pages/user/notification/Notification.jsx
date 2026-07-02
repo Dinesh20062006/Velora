@@ -1,4 +1,3 @@
-import "./Notification.css";
 
 import UserLayout from "../../../layouts/UserLayout";
 

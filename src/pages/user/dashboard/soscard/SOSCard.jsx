@@ -1,4 +1,3 @@
-import "./SOSCard.css";
 import {useNavigate} from "react-router-dom";
 function SOSCard() {
   const navigate = useNavigate();

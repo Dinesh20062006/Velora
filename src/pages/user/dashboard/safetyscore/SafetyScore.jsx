@@ -1,4 +1,3 @@
-import "./SafetyScore.css";
 function SafetyScore() {
   return (
     <div className="safety-score">

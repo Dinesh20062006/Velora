@@ -1,4 +1,3 @@
-import "./Sidebar.css";
 import {useNavigate} from "react-router-dom";
 import {FaHome,FaRoute,FaMapMarkedAlt,FaRobot,FaShieldAlt,FaFileAlt,FaPhoneAlt,FaSignOutAlt} from "react-icons/fa";
 function Sidebar() {

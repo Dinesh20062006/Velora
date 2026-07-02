@@ -1,4 +1,3 @@
-import "./OTP.css";
 import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import otpImage from "../../../../assets/images/otp-banner.png";
